@@ -1,0 +1,6 @@
+{
+  "name": "CipherShare",
+  "description": "A high-security file sharing platform with AES-256 encryption, password protection, and expiring links.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
